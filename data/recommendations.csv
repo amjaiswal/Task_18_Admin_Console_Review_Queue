@@ -1,0 +1,11 @@
+Student_ID,Student_Name,Skills,Job_Role,Match_Score,Recommendation_Status
+S001,Alice,"Python, SQL, Machine Learning",AI Engineer,95,Recommended
+S002,Bob,"Java, Spring Boot, MySQL",Backend Developer,90,Recommended
+S003,Charlie,"Python, TensorFlow, Deep Learning",ML Engineer,96,Recommended
+S004,David,"React, JavaScript, HTML, CSS",Frontend Developer,88,Recommended
+S005,Eva,"Python, Flask, SQL",Backend Developer,87,Recommended
+S006,Frank,"AWS, Docker, Kubernetes",DevOps Engineer,92,Recommended
+S007,Grace,"Python, NLP, Scikit-learn",Data Scientist,97,Recommended
+S008,Henry,"Java, Hibernate",Backend Developer,82,Review
+S009,Ivy,"React, NodeJS, ExpressJS",Full Stack Developer,91,Recommended
+S010,Jack,"Python, OpenCV, YOLO",Computer Vision Engineer,98,Recommended

@@ -1,0 +1,11 @@
+Student_ID,Student_Name,Skills,Job_Role,Match_Score,Recommendation_Status,Parsed_Skills,Explanation
+S001,Alice,"Python, SQL, Machine Learning",AI Engineer,95,Recommended,"['python', 'sql', 'machine learning']",Excellent skill alignment with the job requirements.
+S002,Bob,"Java, Spring Boot, MySQL",Backend Developer,90,Recommended,"['java', 'spring boot', 'mysql']",Strong skill match suitable for recommendation.
+S003,Charlie,"Python, TensorFlow, Deep Learning",ML Engineer,96,Recommended,"['python', 'tensorflow', 'deep learning']",Excellent skill alignment with the job requirements.
+S004,David,"React, JavaScript, HTML, CSS",Frontend Developer,88,Recommended,"['react', 'javascript', 'html', 'css']",Good match but may require additional review.
+S005,Eva,"Python, Flask, SQL",Backend Developer,87,Recommended,"['python', 'flask', 'sql']",Good match but may require additional review.
+S006,Frank,"AWS, Docker, Kubernetes",DevOps Engineer,92,Recommended,"['aws', 'docker', 'kubernetes']",Strong skill match suitable for recommendation.
+S007,Grace,"Python, NLP, Scikit-learn",Data Scientist,97,Recommended,"['python', 'nlp', 'scikit-learn']",Excellent skill alignment with the job requirements.
+S008,Henry,"Java, Hibernate",Backend Developer,82,Review,"['java', 'hibernate']",Low confidence recommendation. Manual review suggested.
+S009,Ivy,"React, NodeJS, ExpressJS",Full Stack Developer,91,Recommended,"['react', 'nodejs', 'expressjs']",Strong skill match suitable for recommendation.
+S010,Jack,"Python, OpenCV, YOLO",Computer Vision Engineer,98,Recommended,"['python', 'opencv', 'yolo']",Excellent skill alignment with the job requirements.
